@@ -2,6 +2,7 @@
 frontend/node_modules
 
 # Build artifacts
+bin/
 frontend/dist
 frontend/tsconfig.app.tsbuildinfo
 
